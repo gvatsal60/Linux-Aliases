@@ -41,7 +41,7 @@ repos:
       - id: trailing-whitespace
   # Ruff for linting and formatting Python files
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: "v0.17.7"
+    rev: "v0.17.8"
     hooks:
       - id: ruff-check
         args: [--fix, --unsafe-fixes]
@@ -53,7 +53,7 @@ repos:
       - id: python-use-type-annotations
   # Runs mypy to check Python type annotations.
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: "v2.4.1"
+    rev: "v2.5.0"
     hooks:
       - id: mypy
   # Pyupgrade for modernizing Python syntax
@@ -68,7 +68,7 @@ repos:
       - id: autopep8
   # Isort for sorting Python imports
   - repo: https://github.com/pycqa/isort
-    rev: "10.0.0b3"
+    rev: "10.0.0b4"
     hooks:
       - id: isort
   # Flake8 for linting Python files
@@ -78,7 +78,7 @@ repos:
       - id: flake8
   # Clang-format for formatting C, C++, and JavaScript files
   - repo: https://github.com/pre-commit/mirrors-clang-format
-    rev: "v23.1.5"
+    rev: "v23.1.8"
     hooks:
       - id: clang-format
   # ESLint for linting JavaScript and TypeScript files
@@ -153,12 +153,12 @@ repos:
       - id: codespell
   # Checkmake for linting Makefiles
   - repo: https://github.com/mrtazz/checkmake
-    rev: "v0.3.2"
+    rev: "v0.3.0"
     hooks:
       - id: checkmake
   # SQLFluff for linting and fixing SQL files
   - repo: https://github.com/sqlfluff/sqlfluff
-    rev: "4.6.0"
+    rev: "4.6.1"
     hooks:
       - id: sqlfluff-lint
       - id: sqlfluff-fix
@@ -175,7 +175,7 @@ repos:
       - id: tf-validate
   # Gitleaks for detecting secrets in Git repositories
   - repo: https://github.com/gitleaks/gitleaks
-    rev: "v8.30.1"
+    rev: "v8.30.0"
     hooks:
       - id: gitleaks
   # Talisman for pre-commit Git hooks to detect sensitive files
@@ -186,7 +186,7 @@ repos:
         entry: cmd --githook pre-commit
   # Markdownlint for linting Markdown files
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: "v0.24.2"
+    rev: "v0.25.0"
     hooks:
       - id: markdownlint-cli2
         args: [--fix]
